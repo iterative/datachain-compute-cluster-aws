@@ -66,7 +66,7 @@ You can securely inject sensitive configuration (such as tokens, passwords, or p
 
    Update the `secrets` list in `variables.tf` in order to grant access to the created secret, and run `terraform apply`
 
-4. **Set an Environment Variable in the Studio Job Settings**
+3. **Set an Environment Variable in the Studio Job Settings**
 
    In DataChain Studio, configure your job with an environment variable that references the secret using the special `aws://` syntax:
 
