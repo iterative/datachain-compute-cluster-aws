@@ -46,6 +46,10 @@ Compute resources will be provisioned through managed Kubernetes clusters we aut
 
 # Guidance
 
+# Granting Access to AWS S3 Buckets DataChain Studio Jobs
+
+Update the `storage_buckets` list in `variables.tf` with the list of S3 bucket names DataChain Studio Jobs should have access to, and run `terraform apply`
+
 # Granting Access to AWS Secrets in DataChain Studio Jobs
 
 You can securely inject sensitive configuration (such as tokens, passwords, or private URLs) into your compute jobs by referencing AWS Secrets Manager secrets through environment variables. This avoids hardcoding credentials and allows fine-grained secret management.
