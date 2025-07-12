@@ -74,7 +74,18 @@ data "aws_iam_policy_document" "datachain_oidc_compute" {
 data "aws_iam_policy_document" "datachain_oidc_storage" {
   statement {
     effect  = "Allow"
-    actions = ["s3:*"]
+    actions = [
+      "s3:GetObject",
+      "s3:ListBucket",
+      "s3:ListBucketVersions",
+      "s3:GetObjectVersion",
+      "s3:GetBucketLocation",
+      "s3:PutObject",
+      "s3:PutBucketCORS",
+      "s3:GetBucketCORS",
+      "s3:DeleteObject",
+      "s3:DeleteObjectVersion"
+    ]
     resources = flatten([
       for bucket in var.storage_buckets : [
         "arn:aws:s3:::${bucket}",
