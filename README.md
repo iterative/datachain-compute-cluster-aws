@@ -67,7 +67,7 @@ You can securely inject sensitive configuration (such as tokens, passwords, or p
    In DataChain Studio, configure your job with an environment variable that references the secret using the special `aws://` syntax:
 
    ```
-   EXAMPLE_SECRET=aws://arn:aws:secretsmanager:us-east-1:000000000000:secret:example-secret/test-abcdef#EXAMPLE_SECRET
+   EXAMPLE_SECRET=awssecret://arn:aws:secretsmanager:us-east-1:000000000000:secret:example-secret/test-abcdef#EXAMPLE_SECRET
    ```
 
    - Replace `arn:aws:secretsmanager:us-east-1:000000000000:secret:example-secret/test-abcdef` with the full ARN of your secret.
