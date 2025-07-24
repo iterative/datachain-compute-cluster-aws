@@ -26,6 +26,15 @@ data "aws_iam_policy_document" "datachain_oidc_compute" {
 
   statement {
     actions = [
+      "ec2:DescribeVpcs",
+      "ec2:DescribeSecurityGroups",
+      "ec2:DescribeSubnets"
+    ]
+    resources = ["*"]
+  }
+
+  statement {
+    actions = [
       "iam:GetRole",
       "iam:ListAttachedRolePolicies"
     ]
