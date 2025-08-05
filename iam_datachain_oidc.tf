@@ -3,6 +3,7 @@ data "aws_caller_identity" "current" {}
 data "aws_iam_policy_document" "datachain_oidc_compute" {
   statement {
     actions = [
+      "eks:AssociateAccessPolicy",
       "eks:CreateCluster",
       "eks:CreateAddon",
       "eks:CreateAccessEntry",
